@@ -5,7 +5,6 @@
 I’m Jabir, a programmer based in Dubai. I build for the web and, lately, for phones, and I like making a device do things you would expect to need a server for: opening building models, finding your face in a folder of photos, counting your reps through the camera, checking your fingerspelling, turning a webcam into a band or a microphone into a game controller. Away from the keyboard I’m usually on the road, watching a film, hunting down something good to eat, or taking photos.
 
 **Portfolio:** [jabir.vercel.app](https://jabir.vercel.app)<br>
-**Email:** [khjabir@gmail.com](mailto:khjabir@gmail.com)
 
 ## What I’m building
 
